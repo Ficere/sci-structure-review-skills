@@ -61,8 +61,8 @@ $PY outputs/scripts/selfcheck.py --work work/selfcheck
 
 29 项覆盖：probe_env；read_case 识别稿件 + 契约键；segment（11 段、26 句；缺核心段=无；缺合规声明=
 data_availability/ethics/funding/conflicts；子小节继承 methods）；prescreen（23 候选、**六面全部有候选**、
-20 种缺陷类型、14 条非缺席 quote 全部逐字命中、id 唯一）；validate（六面均有 findings、confirmed 18、
-needs_review 8、23 个候选全部有决定）；build PASS 且全部交付物存在非空；`result.json` 含 `case_id` + 4 个
+21 种缺陷类型、15 条非缺席 quote 全部逐字命中、id 唯一）；validate（六面均有 findings、confirmed 19、
+needs_review 7、23 个候选全部有决定）；build PASS 且全部交付物存在非空；`result.json` 含 `case_id` + 4 个
 契约字段（`review_report=review_report.md`、`findings=findings.json`、`evidence_map=evidence_index.json`、
 `coverage=coverage.json`）；checks（all_six_facets_reported / all_quotes_verified / all_candidates_decided /
 confirmed_have_evidence_and_fix 全 true，gate PASS）；报告含六面章节 + 覆盖表 + needs_review + 误报控制 +
