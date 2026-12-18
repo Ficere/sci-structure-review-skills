@@ -1,0 +1,16 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "task_instruction": "Diagnose the structural problems of the manuscript and deliver an executable edit plan.",
+  "output_contract": [
+    "case_id",
+    "status",
+    "deliverable",
+    "preserved_facts",
+    "evidence_map",
+    "change_log",
+    "version_boundary",
+    "diagnosis",
+    "edit_plan",
+    "coverage"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "manuscript_sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+  "manuscript_source": "manuscript.md",
+  "scope": "Structural diagnosis of the provided manuscript version + executable, locator-addressed edit proposals.",
+  "not_applied": true,
+  "rewritten_manuscript": false,
+  "author_confirmations": [
+    {
+      "edit_id": "E1",
+      "confirm": "Confirm whether the model is reported elsewhere; if so, cite that section instead."
+    },
+    {
+      "edit_id": "E2",
+      "confirm": "Check that any cross-references to section numbers are updated after the move."
+    },
+    {
+      "edit_id": "E3",
+      "confirm": "Confirm whether sleep architecture was measured; if not, delete the mechanism sentence instead of hedging it."
+    },
+    {
+      "edit_id": "E4",
+      "confirm": "Decide whether the Discussion needs a cross-reference or an interpretation of the claim."
+    },
+    {
+      "edit_id": "E5",
+      "confirm": "Re-check this transition after E2, because the neighbouring section changes."
+    },
+    {
+      "edit_id": "E6",
+      "confirm": "Confirm the sampling frame and that sleep was self-reported before accepting the wording."
+    },
+    {
+      "edit_id": "E7",
+      "confirm": "If 30% is a real result, report it in Results with its denominator instead."
+    }
+  ],
+  "not_covered": [
+    "Language polishing / copy-editing beyond what a structural edit requires",
+    "New experiments, new literature searches or new citations not present in the manuscript/materials",
+    "Fact verification against external sources (no network access)",
+    "Final acceptance decisions: each issue lists confidence and what the author should verify"
+  ],
+  "limitations": [
+    "Deterministic detectors can miss rhetorical or domain-specific structural problems; the Agent must read the manuscript and reject false positives.",
+    "Coverage entries marked no_material_issue mean no structural issue was found in that dimension for this manuscript/version, not that the dimension is unimportant.",
+    "Evidence quotes come from the provided manuscript and supporting materials only."
+  ]
+}

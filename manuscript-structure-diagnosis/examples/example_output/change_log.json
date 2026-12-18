@@ -1,0 +1,226 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "manuscript_modified": false,
+  "applied_changes": [],
+  "why_no_manuscript_rewrite": "The task asks for a structural diagnosis and executable edits, not an unsolicited rewrite; edits are proposals the author can accept/partially accept/reject. The original manuscript is left untouched.",
+  "proposed_changes": [
+    {
+      "edit_id": "E1",
+      "issue_ids": [
+        "D1"
+      ],
+      "action": "align_claim",
+      "source": {
+        "location": "§Introduction ¶3",
+        "paragraph": "P4",
+        "sentence": "P4.S1",
+        "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+      },
+      "target": {
+        "location": "§Introduction ¶3 (in place)"
+      },
+      "instruction": "In the Introduction paragraph that proposes the three-stage architecture model, replace the unreported model promise with the question/association the paper actually tests; do not add new citations or data.",
+      "expected_effect": "The contribution claim matches the reported association and no longer promises an untested model.",
+      "author_confirm": "Confirm whether the model is reported elsewhere; if so, cite that section instead."
+    },
+    {
+      "edit_id": "E2",
+      "issue_ids": [
+        "D2"
+      ],
+      "action": "reorder_section",
+      "source": {
+        "location": "§Results (whole section)",
+        "paragraph": "P10",
+        "sentence": "P10.S3",
+        "anchor": "Participants with a full night of sleep recalled more words than participants with restricted sleep."
+      },
+      "target": {
+        "location": "After §Methods and before §Discussion"
+      },
+      "instruction": "Move the entire §Results section (including its subsections) to sit immediately after §Methods and before §Discussion; keep the order of paragraphs inside Results unchanged.",
+      "expected_effect": "Evidence is presented before interpretation (Introduction > Methods > Results > Discussion > Conclusion).",
+      "author_confirm": "Check that any cross-references to section numbers are updated after the move."
+    },
+    {
+      "edit_id": "E3",
+      "issue_ids": [
+        "D3"
+      ],
+      "action": "qualify_claim",
+      "source": {
+        "location": "§Discussion ¶4",
+        "paragraph": "P9",
+        "sentence": "P9.S1",
+        "anchor": "Sleep architecture causes the observed difference in recall."
+      },
+      "target": {
+        "location": "§Discussion ¶4 (in place)"
+      },
+      "instruction": "In the Discussion sentence that says sleep architecture 'causes' the difference, replace the causal verb with an associational hedge and add one clause stating that the cross-sectional survey cannot establish causation; do not introduce new data or citations.",
+      "expected_effect": "The claim matches the inferential reach of the design.",
+      "author_confirm": "Confirm whether sleep architecture was measured; if not, delete the mechanism sentence instead of hedging it."
+    },
+    {
+      "edit_id": "E4",
+      "issue_ids": [
+        "D4"
+      ],
+      "action": "remove_redundant",
+      "source": {
+        "location": "§Discussion ¶2",
+        "paragraph": "P7",
+        "sentence": "P7.S1",
+        "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+      },
+      "target": {
+        "location": "§Discussion ¶2 (replace or delete the repeated sentence)"
+      },
+      "instruction": "Delete the verbatim repeated sentence in the Discussion or replace it with a short cross-reference to the Introduction, keeping the citation [1] where the claim is first made.",
+      "expected_effect": "The repetition is removed without losing the citation or the argument.",
+      "author_confirm": "Decide whether the Discussion needs a cross-reference or an interpretation of the claim."
+    },
+    {
+      "edit_id": "E5",
+      "issue_ids": [
+        "D5"
+      ],
+      "action": "add_transition",
+      "source": {
+        "location": "§Results ¶1 first sentence",
+        "paragraph": "P10",
+        "sentence": "P10.S1",
+        "anchor": "We collected recall accuracy for 48 participants across 8 weeks."
+      },
+      "target": {
+        "location": "Start of §Results (before the first sentence)"
+      },
+      "instruction": "Add one linking sentence at the start of §Results that states why the results follow from the preceding section (e.g., 'To examine whether sleep duration was associated with recall accuracy, we report ...'); do not add new data or citations.",
+      "expected_effect": "The section boundary has an explicit forward link (re-check after E2 moves Results).",
+      "author_confirm": "Re-check this transition after E2, because the neighbouring section changes."
+    },
+    {
+      "edit_id": "E6",
+      "issue_ids": [
+        "D6"
+      ],
+      "action": "qualify_claim",
+      "source": {
+        "location": "§Conclusion ¶1 first sentence",
+        "paragraph": "P11",
+        "sentence": "P11.S1",
+        "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+      },
+      "target": {
+        "location": "§Conclusion ¶1 (in place)"
+      },
+      "instruction": "In the Conclusion, replace the universal causal claim ('drives ... in all populations') with a hedged association limited to this sample, and add one limitation sentence naming the cross-sectional, single-site design and self-reported sleep; do not add new data.",
+      "expected_effect": "The conclusion stays within the data and the sampling frame and states its limits.",
+      "author_confirm": "Confirm the sampling frame and that sleep was self-reported before accepting the wording."
+    },
+    {
+      "edit_id": "E7",
+      "issue_ids": [
+        "D7"
+      ],
+      "action": "shorten",
+      "source": {
+        "location": "§Conclusion ¶1 second sentence",
+        "paragraph": "P11",
+        "sentence": "P11.S2",
+        "anchor": "30% of participants showed the effect, and it is universally applicable."
+      },
+      "target": {
+        "location": "§Conclusion ¶1 (in place)"
+      },
+      "instruction": "Rewrite or delete the Conclusion sentence containing '30%' and '0.11' because those values do not appear in Results; if retained in the argument, keep only figures reported in Results (0.82, 0.71, p = 0.003).",
+      "expected_effect": "No new evidence appears in the Conclusion; the closing only restates reported results.",
+      "author_confirm": "If 30% is a real result, report it in Results with its denominator instead."
+    }
+  ],
+  "diagnosis_entries": [
+    {
+      "issue_id": "D1",
+      "category": "research_question_alignment",
+      "severity": "medium",
+      "title": "Contribution claim promises an architecture model that the Results never deliver",
+      "locator": "§Introduction ¶3",
+      "action_ids": [
+        "E1"
+      ]
+    },
+    {
+      "issue_id": "D2",
+      "category": "section_structure",
+      "severity": "high",
+      "title": "Discussion appears before Results",
+      "locator": "§Discussion ¶1",
+      "action_ids": [
+        "E2"
+      ]
+    },
+    {
+      "issue_id": "D3",
+      "category": "argument_chain",
+      "severity": "high",
+      "title": "Causal claim from a cross-sectional survey",
+      "locator": "§Discussion ¶4",
+      "action_ids": [
+        "E3"
+      ]
+    },
+    {
+      "issue_id": "D4",
+      "category": "redundancy",
+      "severity": "medium",
+      "title": "Sentence duplicated verbatim between Introduction and Discussion",
+      "locator": "§Introduction ¶1",
+      "action_ids": [
+        "E4"
+      ]
+    },
+    {
+      "issue_id": "D5",
+      "category": "paragraph_relations",
+      "severity": "low",
+      "title": "Abrupt transition from Discussion to Results",
+      "locator": "§Results ¶1",
+      "action_ids": [
+        "E5"
+      ]
+    },
+    {
+      "issue_id": "D6",
+      "category": "conclusion_boundary",
+      "severity": "high",
+      "title": "Universal causal conclusion with no limitations",
+      "locator": "§Conclusion ¶1",
+      "action_ids": [
+        "E6"
+      ]
+    },
+    {
+      "issue_id": "D7",
+      "category": "conclusion_boundary",
+      "severity": "medium",
+      "title": "Conclusion introduces a percentage and a derived difference absent from Results",
+      "locator": "§Conclusion ¶1",
+      "action_ids": [
+        "E7"
+      ]
+    }
+  ],
+  "files_written": [
+    "structural_review.md",
+    "diagnosis.json",
+    "edit_plan.json",
+    "evidence_map.json",
+    "preserved_facts.json",
+    "change_log.json",
+    "version_boundary.json",
+    "compliance_checks.json",
+    "exceptions.json",
+    "result.json"
+  ],
+  "notes": "Every edit is locator-addressed with a verbatim anchor; no full-manuscript rewrite is produced."
+}

@@ -1,0 +1,1335 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "status": "partial",
+  "deliverable": "structural_review.md",
+  "preserved_facts": {
+    "policy": "No new facts, numbers, citations or references are introduced. The manuscript text is not rewritten by this Skill; every proposed edit is locator-addressed and includes a verbatim before-anchor from the manuscript.",
+    "manuscript_modified": false,
+    "manuscript_sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+    "numbers_in_manuscript": 20,
+    "numbers": [
+      {
+        "value": "48",
+        "context": "n is associated with recall accuracy in 48 healthy adults. Recall accuracy was 0.82",
+        "paragraph": "P1",
+        "locator": "§Abstract ¶1",
+        "section": "Abstract"
+      },
+      {
+        "value": "0.82",
+        "context": " 48 healthy adults. Recall accuracy was 0.82 after a full night of sleep and 0.71 aft",
+        "paragraph": "P1",
+        "locator": "§Abstract ¶1",
+        "section": "Abstract"
+      },
+      {
+        "value": "0.71",
+        "context": "as 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003). Thes",
+        "paragraph": "P1",
+        "locator": "§Abstract ¶1",
+        "section": "Abstract"
+      },
+      {
+        "value": "0.003",
+        "context": "ep and 0.71 after restricted sleep (p = 0.003). These findings suggest that sleep dur",
+        "paragraph": "P1",
+        "locator": "§Abstract ¶1",
+        "section": "Abstract"
+      },
+      {
+        "value": "1",
+        "context": "n and has been shown to improve recall [1].",
+        "paragraph": "P2",
+        "locator": "§Introduction ¶1",
+        "section": "Introduction"
+      },
+      {
+        "value": "48",
+        "context": "is cross-sectional survey, we recruited 48 healthy adults from one university site ",
+        "paragraph": "P5",
+        "locator": "§Methods ¶1",
+        "section": "Methods"
+      },
+      {
+        "value": "0.82",
+        "context": "Recall accuracy was 0.82 after a full night of sleep compared wit",
+        "paragraph": "P6",
+        "locator": "§Discussion ¶1",
+        "section": "Discussion"
+      },
+      {
+        "value": "0.71",
+        "context": "ter a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 4",
+        "paragraph": "P6",
+        "locator": "§Discussion ¶1",
+        "section": "Discussion"
+      },
+      {
+        "value": "0.003",
+        "context": "d with 0.71 after restricted sleep (p = 0.003, n = 48).",
+        "paragraph": "P6",
+        "locator": "§Discussion ¶1",
+        "section": "Discussion"
+      },
+      {
+        "value": "48",
+        "context": " after restricted sleep (p = 0.003, n = 48).",
+        "paragraph": "P6",
+        "locator": "§Discussion ¶1",
+        "section": "Discussion"
+      },
+      {
+        "value": "1",
+        "context": "n and has been shown to improve recall [1]. These results prove that sleep comple",
+        "paragraph": "P7",
+        "locator": "§Discussion ¶2",
+        "section": "Discussion"
+      },
+      {
+        "value": "48",
+        "context": "We collected recall accuracy for 48 participants across 8 weeks. Recall accu",
+        "paragraph": "P10",
+        "locator": "§Results ¶1",
+        "section": "Results"
+      },
+      {
+        "value": "8",
+        "context": "all accuracy for 48 participants across 8 weeks. Recall accuracy was 0.82 after a ",
+        "paragraph": "P10",
+        "locator": "§Results ¶1",
+        "section": "Results"
+      },
+      {
+        "value": "0.82",
+        "context": "nts across 8 weeks. Recall accuracy was 0.82 after a full night of sleep and 0.71 aft",
+        "paragraph": "P10",
+        "locator": "§Results ¶1",
+        "section": "Results"
+      },
+      {
+        "value": "0.71",
+        "context": "as 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003, n = 4",
+        "paragraph": "P10",
+        "locator": "§Results ¶1",
+        "section": "Results"
+      },
+      {
+        "value": "0.003",
+        "context": "ep and 0.71 after restricted sleep (p = 0.003, n = 48). Participants with a full nigh",
+        "paragraph": "P10",
+        "locator": "§Results ¶1",
+        "section": "Results"
+      },
+      {
+        "value": "30%",
+        "context": "emory consolidation in all populations. 30% of participants showed the effect, and ",
+        "paragraph": "P11",
+        "locator": "§Conclusion ¶1",
+        "section": "Conclusion"
+      },
+      {
+        "value": "0.11",
+        "context": " this work, recall accuracy improved by 0.11 (from 0.71 to 0.82).",
+        "paragraph": "P11",
+        "locator": "§Conclusion ¶1",
+        "section": "Conclusion"
+      },
+      {
+        "value": "0.71",
+        "context": " recall accuracy improved by 0.11 (from 0.71 to 0.82).",
+        "paragraph": "P11",
+        "locator": "§Conclusion ¶1",
+        "section": "Conclusion"
+      },
+      {
+        "value": "0.82",
+        "context": "accuracy improved by 0.11 (from 0.71 to 0.82).",
+        "paragraph": "P11",
+        "locator": "§Conclusion ¶1",
+        "section": "Conclusion"
+      }
+    ],
+    "quotes": [
+      {
+        "issue_id": "D1",
+        "quote": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+        "locator": "§Introduction ¶3"
+      },
+      {
+        "issue_id": "D2",
+        "quote": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+        "locator": "§Discussion ¶1"
+      },
+      {
+        "issue_id": "D3",
+        "quote": "Sleep architecture causes the observed difference in recall.",
+        "locator": "§Discussion ¶4"
+      },
+      {
+        "issue_id": "D4",
+        "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+        "locator": "§Introduction ¶1"
+      },
+      {
+        "issue_id": "D5",
+        "quote": "We collected recall accuracy for 48 participants across 8 weeks.",
+        "locator": "§Results ¶1"
+      },
+      {
+        "issue_id": "D6",
+        "quote": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+        "locator": "§Conclusion ¶1"
+      },
+      {
+        "issue_id": "D7",
+        "quote": "30% of participants showed the effect, and it is universally applicable.",
+        "locator": "§Conclusion ¶1"
+      }
+    ]
+  },
+  "evidence_map": {
+    "case_id": "SYN-STRUCT-001",
+    "manuscript": {
+      "title": "Sleep Duration and Recall Accuracy in Healthy Adults",
+      "source": "manuscript.md",
+      "sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+      "stats": {
+        "sections": 7,
+        "paragraphs": 12,
+        "sentences": 29,
+        "words": 317,
+        "sections_by_role": {
+          "abstract": 1,
+          "conclusion": 1,
+          "discussion": 1,
+          "introduction": 1,
+          "methods": 1,
+          "references": 1,
+          "results": 1
+        },
+        "citation_markers": 4,
+        "reference_entries": 2
+      },
+      "sections": [
+        {
+          "id": "S1",
+          "heading": "Abstract",
+          "role": "abstract",
+          "words": 51,
+          "paragraphs": 1
+        },
+        {
+          "id": "S2",
+          "heading": "Introduction",
+          "role": "introduction",
+          "words": 54,
+          "paragraphs": 3
+        },
+        {
+          "id": "S3",
+          "heading": "Methods",
+          "role": "methods",
+          "words": 40,
+          "paragraphs": 1
+        },
+        {
+          "id": "S4",
+          "heading": "Discussion",
+          "role": "discussion",
+          "words": 66,
+          "paragraphs": 4
+        },
+        {
+          "id": "S5",
+          "heading": "Results",
+          "role": "results",
+          "words": 47,
+          "paragraphs": 1
+        },
+        {
+          "id": "S6",
+          "heading": "Conclusion",
+          "role": "conclusion",
+          "words": 38,
+          "paragraphs": 1
+        },
+        {
+          "id": "S7",
+          "heading": "References",
+          "role": "references",
+          "words": 21,
+          "paragraphs": 1
+        }
+      ]
+    },
+    "research_question": [
+      {
+        "sentence": "P3.S2",
+        "paragraph": "P3",
+        "locator": "§Introduction ¶2",
+        "text": "We ask whether sleep duration is associated with recall accuracy in healthy adults.",
+        "kind": "aim"
+      }
+    ],
+    "contribution_claims": [
+      {
+        "sentence": "P4.S1",
+        "paragraph": "P4",
+        "locator": "§Introduction ¶3",
+        "text": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+      }
+    ],
+    "claim_candidates": [
+      {
+        "sentence": "P1.S4",
+        "paragraph": "P1",
+        "text": "These findings suggest that sleep duration may support memory."
+      },
+      {
+        "sentence": "P2.S1",
+        "paragraph": "P2",
+        "text": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+      },
+      {
+        "sentence": "P7.S1",
+        "paragraph": "P7",
+        "text": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+      },
+      {
+        "sentence": "P7.S2",
+        "paragraph": "P7",
+        "text": "These results prove that sleep completely restores memory in everyone."
+      },
+      {
+        "sentence": "P9.S1",
+        "paragraph": "P9",
+        "text": "Sleep architecture causes the observed difference in recall."
+      },
+      {
+        "sentence": "P11.S1",
+        "paragraph": "P11",
+        "text": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+      },
+      {
+        "sentence": "P11.S2",
+        "paragraph": "P11",
+        "text": "30% of participants showed the effect, and it is universally applicable."
+      },
+      {
+        "sentence": "P11.S3",
+        "paragraph": "P11",
+        "text": "In this work, recall accuracy improved by 0.11 (from 0.71 to 0.82)."
+      }
+    ],
+    "design": {
+      "type": "observational",
+      "cues": {
+        "observational": true,
+        "experimental": false
+      }
+    },
+    "section_order": [
+      [
+        "S1",
+        "abstract",
+        "Abstract",
+        51,
+        1
+      ],
+      [
+        "S2",
+        "introduction",
+        "Introduction",
+        54,
+        3
+      ],
+      [
+        "S3",
+        "methods",
+        "Methods",
+        40,
+        1
+      ],
+      [
+        "S4",
+        "discussion",
+        "Discussion",
+        66,
+        4
+      ],
+      [
+        "S5",
+        "results",
+        "Results",
+        47,
+        1
+      ],
+      [
+        "S6",
+        "conclusion",
+        "Conclusion",
+        38,
+        1
+      ],
+      [
+        "S7",
+        "references",
+        "References",
+        21,
+        1
+      ]
+    ],
+    "issue_map": [
+      {
+        "issue_id": "D1",
+        "category": "research_question_alignment",
+        "severity": "medium",
+        "title": "Contribution claim promises an architecture model that the Results never deliver",
+        "paragraph": "P4",
+        "sentence": "P4.S1",
+        "locator": "§Introduction ¶3",
+        "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+        "evidence": [
+          {
+            "quote": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+            "sentence": "P4.S1",
+            "locator": "§Introduction ¶3"
+          },
+          {
+            "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+            "sentence": "P10.S3",
+            "locator": "§Results ¶1"
+          }
+        ],
+        "recommended_action_ids": [
+          "E1"
+        ]
+      },
+      {
+        "issue_id": "D2",
+        "category": "section_structure",
+        "severity": "high",
+        "title": "Discussion appears before Results",
+        "paragraph": "P6",
+        "sentence": "P6.S1",
+        "locator": "§Discussion ¶1",
+        "anchor": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+        "evidence": [
+          {
+            "quote": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+            "sentence": "P6.S1",
+            "locator": "§Discussion ¶1"
+          },
+          {
+            "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+            "sentence": "P10.S3",
+            "locator": "§Results ¶1"
+          }
+        ],
+        "recommended_action_ids": [
+          "E2"
+        ]
+      },
+      {
+        "issue_id": "D3",
+        "category": "argument_chain",
+        "severity": "high",
+        "title": "Causal claim from a cross-sectional survey",
+        "paragraph": "P9",
+        "sentence": "P9.S1",
+        "locator": "§Discussion ¶4",
+        "anchor": "Sleep architecture causes the observed difference in recall.",
+        "evidence": [
+          {
+            "quote": "Sleep architecture causes the observed difference in recall.",
+            "sentence": "P9.S1",
+            "locator": "§Discussion ¶4"
+          },
+          {
+            "quote": "We used a linear regression to test the association.",
+            "sentence": "P5.S3",
+            "locator": "§Methods ¶1"
+          }
+        ],
+        "recommended_action_ids": [
+          "E3"
+        ]
+      },
+      {
+        "issue_id": "D4",
+        "category": "redundancy",
+        "severity": "medium",
+        "title": "Sentence duplicated verbatim between Introduction and Discussion",
+        "paragraph": "P2",
+        "sentence": "P2.S1",
+        "locator": "§Introduction ¶1",
+        "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+        "evidence": [
+          {
+            "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+            "sentence": "P2.S1",
+            "locator": "§Introduction ¶1"
+          },
+          {
+            "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+            "sentence": "P7.S1",
+            "locator": "§Discussion ¶2"
+          }
+        ],
+        "recommended_action_ids": [
+          "E4"
+        ]
+      },
+      {
+        "issue_id": "D5",
+        "category": "paragraph_relations",
+        "severity": "low",
+        "title": "Abrupt transition from Discussion to Results",
+        "paragraph": "P10",
+        "sentence": "P10.S1",
+        "locator": "§Results ¶1",
+        "anchor": "We collected recall accuracy for 48 participants across 8 weeks.",
+        "evidence": [
+          {
+            "quote": "We collected recall accuracy for 48 participants across 8 weeks.",
+            "sentence": "P10.S1",
+            "locator": "§Results ¶1"
+          },
+          {
+            "quote": "Lower recall after restricted sleep likely reflects reduced attention during encoding.",
+            "sentence": "P8.S1",
+            "locator": "§Discussion ¶3"
+          }
+        ],
+        "recommended_action_ids": [
+          "E5"
+        ]
+      },
+      {
+        "issue_id": "D6",
+        "category": "conclusion_boundary",
+        "severity": "high",
+        "title": "Universal causal conclusion with no limitations",
+        "paragraph": "P11",
+        "sentence": "P11.S1",
+        "locator": "§Conclusion ¶1",
+        "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+        "evidence": [
+          {
+            "quote": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+            "sentence": "P11.S1",
+            "locator": "§Conclusion ¶1"
+          },
+          {
+            "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+            "sentence": "P10.S3",
+            "locator": "§Results ¶1"
+          }
+        ],
+        "recommended_action_ids": [
+          "E6"
+        ]
+      },
+      {
+        "issue_id": "D7",
+        "category": "conclusion_boundary",
+        "severity": "medium",
+        "title": "Conclusion introduces a percentage and a derived difference absent from Results",
+        "paragraph": "P11",
+        "sentence": "P11.S2",
+        "locator": "§Conclusion ¶1",
+        "anchor": "30% of participants showed the effect, and it is universally applicable.",
+        "evidence": [
+          {
+            "quote": "30% of participants showed the effect, and it is universally applicable.",
+            "sentence": "P11.S2",
+            "locator": "§Conclusion ¶1"
+          },
+          {
+            "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+            "sentence": "P10.S3",
+            "locator": "§Results ¶1"
+          }
+        ],
+        "recommended_action_ids": [
+          "E7"
+        ]
+      }
+    ],
+    "preserved_numbers": 20,
+    "note": "analysis.maps are deterministic candidates; issue_map is the Agent's judged diagnosis with verbatim anchors. Citations/quotes are not expanded beyond the provided materials."
+  },
+  "change_log": {
+    "case_id": "SYN-STRUCT-001",
+    "manuscript_modified": false,
+    "applied_changes": [],
+    "why_no_manuscript_rewrite": "The task asks for a structural diagnosis and executable edits, not an unsolicited rewrite; edits are proposals the author can accept/partially accept/reject. The original manuscript is left untouched.",
+    "proposed_changes": [
+      {
+        "edit_id": "E1",
+        "issue_ids": [
+          "D1"
+        ],
+        "action": "align_claim",
+        "source": {
+          "location": "§Introduction ¶3",
+          "paragraph": "P4",
+          "sentence": "P4.S1",
+          "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+        },
+        "target": {
+          "location": "§Introduction ¶3 (in place)"
+        },
+        "instruction": "In the Introduction paragraph that proposes the three-stage architecture model, replace the unreported model promise with the question/association the paper actually tests; do not add new citations or data.",
+        "expected_effect": "The contribution claim matches the reported association and no longer promises an untested model.",
+        "author_confirm": "Confirm whether the model is reported elsewhere; if so, cite that section instead."
+      },
+      {
+        "edit_id": "E2",
+        "issue_ids": [
+          "D2"
+        ],
+        "action": "reorder_section",
+        "source": {
+          "location": "§Results (whole section)",
+          "paragraph": "P10",
+          "sentence": "P10.S3",
+          "anchor": "Participants with a full night of sleep recalled more words than participants with restricted sleep."
+        },
+        "target": {
+          "location": "After §Methods and before §Discussion"
+        },
+        "instruction": "Move the entire §Results section (including its subsections) to sit immediately after §Methods and before §Discussion; keep the order of paragraphs inside Results unchanged.",
+        "expected_effect": "Evidence is presented before interpretation (Introduction > Methods > Results > Discussion > Conclusion).",
+        "author_confirm": "Check that any cross-references to section numbers are updated after the move."
+      },
+      {
+        "edit_id": "E3",
+        "issue_ids": [
+          "D3"
+        ],
+        "action": "qualify_claim",
+        "source": {
+          "location": "§Discussion ¶4",
+          "paragraph": "P9",
+          "sentence": "P9.S1",
+          "anchor": "Sleep architecture causes the observed difference in recall."
+        },
+        "target": {
+          "location": "§Discussion ¶4 (in place)"
+        },
+        "instruction": "In the Discussion sentence that says sleep architecture 'causes' the difference, replace the causal verb with an associational hedge and add one clause stating that the cross-sectional survey cannot establish causation; do not introduce new data or citations.",
+        "expected_effect": "The claim matches the inferential reach of the design.",
+        "author_confirm": "Confirm whether sleep architecture was measured; if not, delete the mechanism sentence instead of hedging it."
+      },
+      {
+        "edit_id": "E4",
+        "issue_ids": [
+          "D4"
+        ],
+        "action": "remove_redundant",
+        "source": {
+          "location": "§Discussion ¶2",
+          "paragraph": "P7",
+          "sentence": "P7.S1",
+          "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+        },
+        "target": {
+          "location": "§Discussion ¶2 (replace or delete the repeated sentence)"
+        },
+        "instruction": "Delete the verbatim repeated sentence in the Discussion or replace it with a short cross-reference to the Introduction, keeping the citation [1] where the claim is first made.",
+        "expected_effect": "The repetition is removed without losing the citation or the argument.",
+        "author_confirm": "Decide whether the Discussion needs a cross-reference or an interpretation of the claim."
+      },
+      {
+        "edit_id": "E5",
+        "issue_ids": [
+          "D5"
+        ],
+        "action": "add_transition",
+        "source": {
+          "location": "§Results ¶1 first sentence",
+          "paragraph": "P10",
+          "sentence": "P10.S1",
+          "anchor": "We collected recall accuracy for 48 participants across 8 weeks."
+        },
+        "target": {
+          "location": "Start of §Results (before the first sentence)"
+        },
+        "instruction": "Add one linking sentence at the start of §Results that states why the results follow from the preceding section (e.g., 'To examine whether sleep duration was associated with recall accuracy, we report ...'); do not add new data or citations.",
+        "expected_effect": "The section boundary has an explicit forward link (re-check after E2 moves Results).",
+        "author_confirm": "Re-check this transition after E2, because the neighbouring section changes."
+      },
+      {
+        "edit_id": "E6",
+        "issue_ids": [
+          "D6"
+        ],
+        "action": "qualify_claim",
+        "source": {
+          "location": "§Conclusion ¶1 first sentence",
+          "paragraph": "P11",
+          "sentence": "P11.S1",
+          "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+        },
+        "target": {
+          "location": "§Conclusion ¶1 (in place)"
+        },
+        "instruction": "In the Conclusion, replace the universal causal claim ('drives ... in all populations') with a hedged association limited to this sample, and add one limitation sentence naming the cross-sectional, single-site design and self-reported sleep; do not add new data.",
+        "expected_effect": "The conclusion stays within the data and the sampling frame and states its limits.",
+        "author_confirm": "Confirm the sampling frame and that sleep was self-reported before accepting the wording."
+      },
+      {
+        "edit_id": "E7",
+        "issue_ids": [
+          "D7"
+        ],
+        "action": "shorten",
+        "source": {
+          "location": "§Conclusion ¶1 second sentence",
+          "paragraph": "P11",
+          "sentence": "P11.S2",
+          "anchor": "30% of participants showed the effect, and it is universally applicable."
+        },
+        "target": {
+          "location": "§Conclusion ¶1 (in place)"
+        },
+        "instruction": "Rewrite or delete the Conclusion sentence containing '30%' and '0.11' because those values do not appear in Results; if retained in the argument, keep only figures reported in Results (0.82, 0.71, p = 0.003).",
+        "expected_effect": "No new evidence appears in the Conclusion; the closing only restates reported results.",
+        "author_confirm": "If 30% is a real result, report it in Results with its denominator instead."
+      }
+    ],
+    "diagnosis_entries": [
+      {
+        "issue_id": "D1",
+        "category": "research_question_alignment",
+        "severity": "medium",
+        "title": "Contribution claim promises an architecture model that the Results never deliver",
+        "locator": "§Introduction ¶3",
+        "action_ids": [
+          "E1"
+        ]
+      },
+      {
+        "issue_id": "D2",
+        "category": "section_structure",
+        "severity": "high",
+        "title": "Discussion appears before Results",
+        "locator": "§Discussion ¶1",
+        "action_ids": [
+          "E2"
+        ]
+      },
+      {
+        "issue_id": "D3",
+        "category": "argument_chain",
+        "severity": "high",
+        "title": "Causal claim from a cross-sectional survey",
+        "locator": "§Discussion ¶4",
+        "action_ids": [
+          "E3"
+        ]
+      },
+      {
+        "issue_id": "D4",
+        "category": "redundancy",
+        "severity": "medium",
+        "title": "Sentence duplicated verbatim between Introduction and Discussion",
+        "locator": "§Introduction ¶1",
+        "action_ids": [
+          "E4"
+        ]
+      },
+      {
+        "issue_id": "D5",
+        "category": "paragraph_relations",
+        "severity": "low",
+        "title": "Abrupt transition from Discussion to Results",
+        "locator": "§Results ¶1",
+        "action_ids": [
+          "E5"
+        ]
+      },
+      {
+        "issue_id": "D6",
+        "category": "conclusion_boundary",
+        "severity": "high",
+        "title": "Universal causal conclusion with no limitations",
+        "locator": "§Conclusion ¶1",
+        "action_ids": [
+          "E6"
+        ]
+      },
+      {
+        "issue_id": "D7",
+        "category": "conclusion_boundary",
+        "severity": "medium",
+        "title": "Conclusion introduces a percentage and a derived difference absent from Results",
+        "locator": "§Conclusion ¶1",
+        "action_ids": [
+          "E7"
+        ]
+      }
+    ],
+    "files_written": [
+      "structural_review.md",
+      "diagnosis.json",
+      "edit_plan.json",
+      "evidence_map.json",
+      "preserved_facts.json",
+      "change_log.json",
+      "version_boundary.json",
+      "compliance_checks.json",
+      "exceptions.json",
+      "result.json"
+    ],
+    "notes": "Every edit is locator-addressed with a verbatim anchor; no full-manuscript rewrite is produced."
+  },
+  "version_boundary": {
+    "case_id": "SYN-STRUCT-001",
+    "manuscript_sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+    "manuscript_source": "manuscript.md",
+    "scope": "Structural diagnosis of the provided manuscript version + executable, locator-addressed edit proposals.",
+    "not_applied": true,
+    "rewritten_manuscript": false,
+    "author_confirmations": [
+      {
+        "edit_id": "E1",
+        "confirm": "Confirm whether the model is reported elsewhere; if so, cite that section instead."
+      },
+      {
+        "edit_id": "E2",
+        "confirm": "Check that any cross-references to section numbers are updated after the move."
+      },
+      {
+        "edit_id": "E3",
+        "confirm": "Confirm whether sleep architecture was measured; if not, delete the mechanism sentence instead of hedging it."
+      },
+      {
+        "edit_id": "E4",
+        "confirm": "Decide whether the Discussion needs a cross-reference or an interpretation of the claim."
+      },
+      {
+        "edit_id": "E5",
+        "confirm": "Re-check this transition after E2, because the neighbouring section changes."
+      },
+      {
+        "edit_id": "E6",
+        "confirm": "Confirm the sampling frame and that sleep was self-reported before accepting the wording."
+      },
+      {
+        "edit_id": "E7",
+        "confirm": "If 30% is a real result, report it in Results with its denominator instead."
+      }
+    ],
+    "not_covered": [
+      "Language polishing / copy-editing beyond what a structural edit requires",
+      "New experiments, new literature searches or new citations not present in the manuscript/materials",
+      "Fact verification against external sources (no network access)",
+      "Final acceptance decisions: each issue lists confidence and what the author should verify"
+    ],
+    "limitations": [
+      "Deterministic detectors can miss rhetorical or domain-specific structural problems; the Agent must read the manuscript and reject false positives.",
+      "Coverage entries marked no_material_issue mean no structural issue was found in that dimension for this manuscript/version, not that the dimension is unimportant.",
+      "Evidence quotes come from the provided manuscript and supporting materials only."
+    ]
+  },
+  "diagnosis": [
+    {
+      "id": "D1",
+      "category": "research_question_alignment",
+      "severity": "medium",
+      "title": "Contribution claim promises an architecture model that the Results never deliver",
+      "location": {
+        "section": "Introduction",
+        "paragraph": "P4",
+        "sentence": "P4.S1",
+        "locator": "§Introduction ¶3",
+        "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+      },
+      "observation": "The Introduction promises a 'three-stage consolidation architecture model', but the Results only report an association between sleep duration and recall accuracy; the model is never tested or reported.",
+      "evidence": [
+        {
+          "quote": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+          "sentence": "P4.S1",
+          "locator": "§Introduction ¶3"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "why_structural": "The stated contribution is not aligned with the reported evidence; readers are promised a model that the paper does not deliver.",
+      "recommended_action_ids": [
+        "E1"
+      ],
+      "confidence": "high",
+      "author_check": "Confirm whether the architecture model is reported in a supplementary section; if not, narrow the contribution to the association actually tested."
+    },
+    {
+      "id": "D2",
+      "category": "section_structure",
+      "severity": "high",
+      "title": "Discussion appears before Results",
+      "location": {
+        "section": "Discussion",
+        "paragraph": "P6",
+        "sentence": "P6.S1",
+        "locator": "§Discussion ¶1",
+        "anchor": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48)."
+      },
+      "observation": "The top-level order is Introduction > Methods > Discussion > Results > Conclusion; the Discussion interprets findings that have not been presented yet.",
+      "evidence": [
+        {
+          "quote": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+          "sentence": "P6.S1",
+          "locator": "§Discussion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "why_structural": "The narrative order breaks the question -> method -> evidence -> interpretation chain.",
+      "recommended_action_ids": [
+        "E2"
+      ],
+      "confidence": "high",
+      "author_check": "Check the target journal order (Results then Discussion) and whether subsections move with the section."
+    },
+    {
+      "id": "D3",
+      "category": "argument_chain",
+      "severity": "high",
+      "title": "Causal claim from a cross-sectional survey",
+      "location": {
+        "section": "Discussion",
+        "paragraph": "P9",
+        "sentence": "P9.S1",
+        "locator": "§Discussion ¶4",
+        "anchor": "Sleep architecture causes the observed difference in recall."
+      },
+      "observation": "The Discussion states that sleep architecture 'causes' the observed difference, while the Methods describe a cross-sectional survey with a linear regression; no design feature supports a causal attribution.",
+      "evidence": [
+        {
+          "quote": "Sleep architecture causes the observed difference in recall.",
+          "sentence": "P9.S1",
+          "locator": "§Discussion ¶4"
+        },
+        {
+          "quote": "We used a linear regression to test the association.",
+          "sentence": "P5.S3",
+          "locator": "§Methods ¶1"
+        }
+      ],
+      "why_structural": "The claim exceeds the inferential reach of the design; the argument chain jumps from association to causation without an identifying strategy.",
+      "recommended_action_ids": [
+        "E3"
+      ],
+      "confidence": "high",
+      "author_check": "Confirm the design description; if sleep architecture was not measured, remove the mechanism sentence rather than only hedging it."
+    },
+    {
+      "id": "D4",
+      "category": "redundancy",
+      "severity": "medium",
+      "title": "Sentence duplicated verbatim between Introduction and Discussion",
+      "location": {
+        "section": "Introduction",
+        "paragraph": "P2",
+        "sentence": "P2.S1",
+        "locator": "§Introduction ¶1",
+        "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+      },
+      "observation": "The sentence about sleep being essential is repeated verbatim in the Discussion; the second occurrence adds no new function or evidence.",
+      "evidence": [
+        {
+          "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+          "sentence": "P2.S1",
+          "locator": "§Introduction ¶1"
+        },
+        {
+          "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+          "sentence": "P7.S1",
+          "locator": "§Discussion ¶2"
+        }
+      ],
+      "why_structural": "Verbatim repetition across sections inflates length and blurs which section owns the claim.",
+      "recommended_action_ids": [
+        "E4"
+      ],
+      "confidence": "high",
+      "author_check": "Decide whether the Discussion should cross-reference the Introduction or instead interpret the claim."
+    },
+    {
+      "id": "D5",
+      "category": "paragraph_relations",
+      "severity": "low",
+      "title": "Abrupt transition from Discussion to Results",
+      "location": {
+        "section": "Results",
+        "paragraph": "P10",
+        "sentence": "P10.S1",
+        "locator": "§Results ¶1",
+        "anchor": "We collected recall accuracy for 48 participants across 8 weeks."
+      },
+      "observation": "The Results section starts directly with data collection, and the preceding Discussion ends without a forward link; the reader is not told why the results follow the interpretation.",
+      "evidence": [
+        {
+          "quote": "We collected recall accuracy for 48 participants across 8 weeks.",
+          "sentence": "P10.S1",
+          "locator": "§Results ¶1"
+        },
+        {
+          "quote": "Lower recall after restricted sleep likely reflects reduced attention during encoding.",
+          "sentence": "P8.S1",
+          "locator": "§Discussion ¶3"
+        }
+      ],
+      "why_structural": "Section-level cohesion is missing: no connective or forward-linking sentence ties the two sections (once D2 is fixed, check the Methods -> Results boundary as well).",
+      "recommended_action_ids": [
+        "E5"
+      ],
+      "confidence": "medium",
+      "author_check": "After moving Results before Discussion (E2), re-check whether the transition is still needed at the new boundary."
+    },
+    {
+      "id": "D6",
+      "category": "conclusion_boundary",
+      "severity": "high",
+      "title": "Universal causal conclusion with no limitations",
+      "location": {
+        "section": "Conclusion",
+        "paragraph": "P11",
+        "sentence": "P11.S1",
+        "locator": "§Conclusion ¶1",
+        "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+      },
+      "observation": "The Conclusion claims that sleep duration 'drives' consolidation 'in all populations' and that the effect is universally applicable, without hedging, without a limitations statement and from a single-site cross-sectional survey.",
+      "evidence": [
+        {
+          "quote": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+          "sentence": "P11.S1",
+          "locator": "§Conclusion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "why_structural": "The conclusion exceeds the data and the sampling frame; scope limits and the associational nature of the design are omitted.",
+      "recommended_action_ids": [
+        "E6"
+      ],
+      "confidence": "high",
+      "author_check": "Confirm the sampling frame and measures; narrow the conclusion to the sample and state the cross-sectional limitation."
+    },
+    {
+      "id": "D7",
+      "category": "conclusion_boundary",
+      "severity": "medium",
+      "title": "Conclusion introduces a percentage and a derived difference absent from Results",
+      "location": {
+        "section": "Conclusion",
+        "paragraph": "P11",
+        "sentence": "P11.S2",
+        "locator": "§Conclusion ¶1",
+        "anchor": "30% of participants showed the effect, and it is universally applicable."
+      },
+      "observation": "The Conclusion reports '30% of participants' and '0.11', neither of which appears in the Results; new evidence appears at the closing.",
+      "evidence": [
+        {
+          "quote": "30% of participants showed the effect, and it is universally applicable.",
+          "sentence": "P11.S2",
+          "locator": "§Conclusion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "why_structural": "Facts introduced only in the Conclusion cannot be checked against the evidence section.",
+      "recommended_action_ids": [
+        "E7"
+      ],
+      "confidence": "high",
+      "author_check": "If 30% is a real result, report it in Results with its denominator; otherwise remove it."
+    }
+  ],
+  "edit_plan": {
+    "case_id": "SYN-STRUCT-001",
+    "principle": "Locator-targeted edits only; no wholesale rewrite; no new facts/numbers/citations; the manuscript is left untouched and the author decides accept/partial/reject per edit.",
+    "edits": [
+      {
+        "id": "E1",
+        "issue_ids": [
+          "D1"
+        ],
+        "action": "align_claim",
+        "source": {
+          "location": "§Introduction ¶3",
+          "paragraph": "P4",
+          "sentence": "P4.S1",
+          "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+        },
+        "target": {
+          "location": "§Introduction ¶3 (in place)"
+        },
+        "instruction": "In the Introduction paragraph that proposes the three-stage architecture model, replace the unreported model promise with the question/association the paper actually tests; do not add new citations or data.",
+        "before": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+        "after": "We examine whether sleep duration is associated with recall accuracy in healthy adults.",
+        "expected_effect": "The contribution claim matches the reported association and no longer promises an untested model.",
+        "author_confirm": "Confirm whether the model is reported elsewhere; if so, cite that section instead.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E2",
+        "issue_ids": [
+          "D2"
+        ],
+        "action": "reorder_section",
+        "source": {
+          "location": "§Results (whole section)",
+          "paragraph": "P10",
+          "sentence": "P10.S3",
+          "anchor": "Participants with a full night of sleep recalled more words than participants with restricted sleep."
+        },
+        "target": {
+          "location": "After §Methods and before §Discussion"
+        },
+        "instruction": "Move the entire §Results section (including its subsections) to sit immediately after §Methods and before §Discussion; keep the order of paragraphs inside Results unchanged.",
+        "expected_effect": "Evidence is presented before interpretation (Introduction > Methods > Results > Discussion > Conclusion).",
+        "author_confirm": "Check that any cross-references to section numbers are updated after the move.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E3",
+        "issue_ids": [
+          "D3"
+        ],
+        "action": "qualify_claim",
+        "source": {
+          "location": "§Discussion ¶4",
+          "paragraph": "P9",
+          "sentence": "P9.S1",
+          "anchor": "Sleep architecture causes the observed difference in recall."
+        },
+        "target": {
+          "location": "§Discussion ¶4 (in place)"
+        },
+        "instruction": "In the Discussion sentence that says sleep architecture 'causes' the difference, replace the causal verb with an associational hedge and add one clause stating that the cross-sectional survey cannot establish causation; do not introduce new data or citations.",
+        "before": "Sleep architecture causes the observed difference in recall.",
+        "after": "Sleep architecture may be associated with the observed difference in recall, although the cross-sectional survey cannot establish causation.",
+        "expected_effect": "The claim matches the inferential reach of the design.",
+        "author_confirm": "Confirm whether sleep architecture was measured; if not, delete the mechanism sentence instead of hedging it.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E4",
+        "issue_ids": [
+          "D4"
+        ],
+        "action": "remove_redundant",
+        "source": {
+          "location": "§Discussion ¶2",
+          "paragraph": "P7",
+          "sentence": "P7.S1",
+          "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+        },
+        "target": {
+          "location": "§Discussion ¶2 (replace or delete the repeated sentence)"
+        },
+        "instruction": "Delete the verbatim repeated sentence in the Discussion or replace it with a short cross-reference to the Introduction, keeping the citation [1] where the claim is first made.",
+        "before": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+        "after": "As introduced above, sleep is essential for memory consolidation [1].",
+        "expected_effect": "The repetition is removed without losing the citation or the argument.",
+        "author_confirm": "Decide whether the Discussion needs a cross-reference or an interpretation of the claim.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E5",
+        "issue_ids": [
+          "D5"
+        ],
+        "action": "add_transition",
+        "source": {
+          "location": "§Results ¶1 first sentence",
+          "paragraph": "P10",
+          "sentence": "P10.S1",
+          "anchor": "We collected recall accuracy for 48 participants across 8 weeks."
+        },
+        "target": {
+          "location": "Start of §Results (before the first sentence)"
+        },
+        "instruction": "Add one linking sentence at the start of §Results that states why the results follow from the preceding section (e.g., 'To examine whether sleep duration was associated with recall accuracy, we report ...'); do not add new data or citations.",
+        "after": "To examine whether sleep duration was associated with recall accuracy, we next report the observed group difference.",
+        "expected_effect": "The section boundary has an explicit forward link (re-check after E2 moves Results).",
+        "author_confirm": "Re-check this transition after E2, because the neighbouring section changes.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E6",
+        "issue_ids": [
+          "D6"
+        ],
+        "action": "qualify_claim",
+        "source": {
+          "location": "§Conclusion ¶1 first sentence",
+          "paragraph": "P11",
+          "sentence": "P11.S1",
+          "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+        },
+        "target": {
+          "location": "§Conclusion ¶1 (in place)"
+        },
+        "instruction": "In the Conclusion, replace the universal causal claim ('drives ... in all populations') with a hedged association limited to this sample, and add one limitation sentence naming the cross-sectional, single-site design and self-reported sleep; do not add new data.",
+        "before": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+        "after": "In this sample, longer sleep duration was associated with higher recall accuracy; the cross-sectional, single-site design limits causal and general claims.",
+        "expected_effect": "The conclusion stays within the data and the sampling frame and states its limits.",
+        "author_confirm": "Confirm the sampling frame and that sleep was self-reported before accepting the wording.",
+        "depends_on": [],
+        "priority": 1
+      },
+      {
+        "id": "E7",
+        "issue_ids": [
+          "D7"
+        ],
+        "action": "shorten",
+        "source": {
+          "location": "§Conclusion ¶1 second sentence",
+          "paragraph": "P11",
+          "sentence": "P11.S2",
+          "anchor": "30% of participants showed the effect, and it is universally applicable."
+        },
+        "target": {
+          "location": "§Conclusion ¶1 (in place)"
+        },
+        "instruction": "Rewrite or delete the Conclusion sentence containing '30%' and '0.11' because those values do not appear in Results; if retained in the argument, keep only figures reported in Results (0.82, 0.71, p = 0.003).",
+        "before": "30% of participants showed the effect, and it is universally applicable.",
+        "after": "Participants showed higher recall accuracy after a full night of sleep than after restricted sleep (0.82 vs 0.71).",
+        "expected_effect": "No new evidence appears in the Conclusion; the closing only restates reported results.",
+        "author_confirm": "If 30% is a real result, report it in Results with its denominator instead.",
+        "depends_on": [],
+        "priority": 1
+      }
+    ],
+    "ordering": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "not_changed": [
+      "Manuscript text (proposals only)",
+      "References",
+      "Reported numbers 0.82, 0.71, p = 0.003, n = 48"
+    ]
+  },
+  "coverage": {
+    "research_question_alignment": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D1"
+      ],
+      "note": "Contribution claim vs delivered results checked; the question itself is stated and echoed in the closing."
+    },
+    "section_structure": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D2"
+      ],
+      "note": "Section order anomaly; all six main sections are present."
+    },
+    "argument_chain": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D3"
+      ],
+      "note": "Causal claim from a cross-sectional design; other claims carry a citation or a statistic in the same paragraph."
+    },
+    "paragraph_relations": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D5"
+      ],
+      "note": "Abrupt Discussion -> Results boundary; within-paragraph structure otherwise readable."
+    },
+    "redundancy": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D4"
+      ],
+      "note": "One verbatim duplicate across Introduction and Discussion."
+    },
+    "conclusion_boundary": {
+      "status": "issues_found",
+      "issue_ids": [
+        "D6",
+        "D7"
+      ],
+      "note": "Universal/causal language, no limitations, and new numbers in the Conclusion."
+    }
+  },
+  "pipeline_version": "1.0.0",
+  "deliverable_files": [
+    "structural_review.md",
+    "diagnosis.json",
+    "edit_plan.json",
+    "evidence_map.json",
+    "preserved_facts.json",
+    "change_log.json",
+    "version_boundary.json"
+  ],
+  "artifacts": {
+    "review": "structural_review.md",
+    "diagnosis": "diagnosis.json",
+    "edit_plan": "edit_plan.json",
+    "evidence_map": "evidence_map.json",
+    "preserved_facts": "preserved_facts.json",
+    "change_log": "change_log.json",
+    "version_boundary": "version_boundary.json",
+    "compliance_checks": "compliance_checks.json",
+    "exceptions": "exceptions.json"
+  },
+  "summary": {
+    "issues": 7,
+    "edits": 7,
+    "issues_by_category": {
+      "research_question_alignment": 1,
+      "section_structure": 1,
+      "argument_chain": 1,
+      "paragraph_relations": 1,
+      "redundancy": 1,
+      "conclusion_boundary": 2
+    },
+    "issues_by_severity": {
+      "high": 3,
+      "medium": 3,
+      "low": 1
+    },
+    "coverage": {
+      "research_question_alignment": "issues_found",
+      "section_structure": "issues_found",
+      "argument_chain": "issues_found",
+      "paragraph_relations": "issues_found",
+      "redundancy": "issues_found",
+      "conclusion_boundary": "issues_found"
+    },
+    "checks_pass": 17,
+    "checks_warn": 0,
+    "checks_fail": 0
+  }
+}

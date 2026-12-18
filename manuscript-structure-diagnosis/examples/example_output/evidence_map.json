@@ -1,0 +1,372 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "manuscript": {
+    "title": "Sleep Duration and Recall Accuracy in Healthy Adults",
+    "source": "manuscript.md",
+    "sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+    "stats": {
+      "sections": 7,
+      "paragraphs": 12,
+      "sentences": 29,
+      "words": 317,
+      "sections_by_role": {
+        "abstract": 1,
+        "conclusion": 1,
+        "discussion": 1,
+        "introduction": 1,
+        "methods": 1,
+        "references": 1,
+        "results": 1
+      },
+      "citation_markers": 4,
+      "reference_entries": 2
+    },
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Abstract",
+        "role": "abstract",
+        "words": 51,
+        "paragraphs": 1
+      },
+      {
+        "id": "S2",
+        "heading": "Introduction",
+        "role": "introduction",
+        "words": 54,
+        "paragraphs": 3
+      },
+      {
+        "id": "S3",
+        "heading": "Methods",
+        "role": "methods",
+        "words": 40,
+        "paragraphs": 1
+      },
+      {
+        "id": "S4",
+        "heading": "Discussion",
+        "role": "discussion",
+        "words": 66,
+        "paragraphs": 4
+      },
+      {
+        "id": "S5",
+        "heading": "Results",
+        "role": "results",
+        "words": 47,
+        "paragraphs": 1
+      },
+      {
+        "id": "S6",
+        "heading": "Conclusion",
+        "role": "conclusion",
+        "words": 38,
+        "paragraphs": 1
+      },
+      {
+        "id": "S7",
+        "heading": "References",
+        "role": "references",
+        "words": 21,
+        "paragraphs": 1
+      }
+    ]
+  },
+  "research_question": [
+    {
+      "sentence": "P3.S2",
+      "paragraph": "P3",
+      "locator": "§Introduction ¶2",
+      "text": "We ask whether sleep duration is associated with recall accuracy in healthy adults.",
+      "kind": "aim"
+    }
+  ],
+  "contribution_claims": [
+    {
+      "sentence": "P4.S1",
+      "paragraph": "P4",
+      "locator": "§Introduction ¶3",
+      "text": "We propose a three-stage consolidation architecture model of sleep-dependent memory."
+    }
+  ],
+  "claim_candidates": [
+    {
+      "sentence": "P1.S4",
+      "paragraph": "P1",
+      "text": "These findings suggest that sleep duration may support memory."
+    },
+    {
+      "sentence": "P2.S1",
+      "paragraph": "P2",
+      "text": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+    },
+    {
+      "sentence": "P7.S1",
+      "paragraph": "P7",
+      "text": "Sleep is essential for memory consolidation and has been shown to improve recall [1]."
+    },
+    {
+      "sentence": "P7.S2",
+      "paragraph": "P7",
+      "text": "These results prove that sleep completely restores memory in everyone."
+    },
+    {
+      "sentence": "P9.S1",
+      "paragraph": "P9",
+      "text": "Sleep architecture causes the observed difference in recall."
+    },
+    {
+      "sentence": "P11.S1",
+      "paragraph": "P11",
+      "text": "These results demonstrate that sleep duration drives memory consolidation in all populations."
+    },
+    {
+      "sentence": "P11.S2",
+      "paragraph": "P11",
+      "text": "30% of participants showed the effect, and it is universally applicable."
+    },
+    {
+      "sentence": "P11.S3",
+      "paragraph": "P11",
+      "text": "In this work, recall accuracy improved by 0.11 (from 0.71 to 0.82)."
+    }
+  ],
+  "design": {
+    "type": "observational",
+    "cues": {
+      "observational": true,
+      "experimental": false
+    }
+  },
+  "section_order": [
+    [
+      "S1",
+      "abstract",
+      "Abstract",
+      51,
+      1
+    ],
+    [
+      "S2",
+      "introduction",
+      "Introduction",
+      54,
+      3
+    ],
+    [
+      "S3",
+      "methods",
+      "Methods",
+      40,
+      1
+    ],
+    [
+      "S4",
+      "discussion",
+      "Discussion",
+      66,
+      4
+    ],
+    [
+      "S5",
+      "results",
+      "Results",
+      47,
+      1
+    ],
+    [
+      "S6",
+      "conclusion",
+      "Conclusion",
+      38,
+      1
+    ],
+    [
+      "S7",
+      "references",
+      "References",
+      21,
+      1
+    ]
+  ],
+  "issue_map": [
+    {
+      "issue_id": "D1",
+      "category": "research_question_alignment",
+      "severity": "medium",
+      "title": "Contribution claim promises an architecture model that the Results never deliver",
+      "paragraph": "P4",
+      "sentence": "P4.S1",
+      "locator": "§Introduction ¶3",
+      "anchor": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+      "evidence": [
+        {
+          "quote": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+          "sentence": "P4.S1",
+          "locator": "§Introduction ¶3"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "recommended_action_ids": [
+        "E1"
+      ]
+    },
+    {
+      "issue_id": "D2",
+      "category": "section_structure",
+      "severity": "high",
+      "title": "Discussion appears before Results",
+      "paragraph": "P6",
+      "sentence": "P6.S1",
+      "locator": "§Discussion ¶1",
+      "anchor": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+      "evidence": [
+        {
+          "quote": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+          "sentence": "P6.S1",
+          "locator": "§Discussion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "recommended_action_ids": [
+        "E2"
+      ]
+    },
+    {
+      "issue_id": "D3",
+      "category": "argument_chain",
+      "severity": "high",
+      "title": "Causal claim from a cross-sectional survey",
+      "paragraph": "P9",
+      "sentence": "P9.S1",
+      "locator": "§Discussion ¶4",
+      "anchor": "Sleep architecture causes the observed difference in recall.",
+      "evidence": [
+        {
+          "quote": "Sleep architecture causes the observed difference in recall.",
+          "sentence": "P9.S1",
+          "locator": "§Discussion ¶4"
+        },
+        {
+          "quote": "We used a linear regression to test the association.",
+          "sentence": "P5.S3",
+          "locator": "§Methods ¶1"
+        }
+      ],
+      "recommended_action_ids": [
+        "E3"
+      ]
+    },
+    {
+      "issue_id": "D4",
+      "category": "redundancy",
+      "severity": "medium",
+      "title": "Sentence duplicated verbatim between Introduction and Discussion",
+      "paragraph": "P2",
+      "sentence": "P2.S1",
+      "locator": "§Introduction ¶1",
+      "anchor": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+      "evidence": [
+        {
+          "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+          "sentence": "P2.S1",
+          "locator": "§Introduction ¶1"
+        },
+        {
+          "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+          "sentence": "P7.S1",
+          "locator": "§Discussion ¶2"
+        }
+      ],
+      "recommended_action_ids": [
+        "E4"
+      ]
+    },
+    {
+      "issue_id": "D5",
+      "category": "paragraph_relations",
+      "severity": "low",
+      "title": "Abrupt transition from Discussion to Results",
+      "paragraph": "P10",
+      "sentence": "P10.S1",
+      "locator": "§Results ¶1",
+      "anchor": "We collected recall accuracy for 48 participants across 8 weeks.",
+      "evidence": [
+        {
+          "quote": "We collected recall accuracy for 48 participants across 8 weeks.",
+          "sentence": "P10.S1",
+          "locator": "§Results ¶1"
+        },
+        {
+          "quote": "Lower recall after restricted sleep likely reflects reduced attention during encoding.",
+          "sentence": "P8.S1",
+          "locator": "§Discussion ¶3"
+        }
+      ],
+      "recommended_action_ids": [
+        "E5"
+      ]
+    },
+    {
+      "issue_id": "D6",
+      "category": "conclusion_boundary",
+      "severity": "high",
+      "title": "Universal causal conclusion with no limitations",
+      "paragraph": "P11",
+      "sentence": "P11.S1",
+      "locator": "§Conclusion ¶1",
+      "anchor": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+      "evidence": [
+        {
+          "quote": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+          "sentence": "P11.S1",
+          "locator": "§Conclusion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "recommended_action_ids": [
+        "E6"
+      ]
+    },
+    {
+      "issue_id": "D7",
+      "category": "conclusion_boundary",
+      "severity": "medium",
+      "title": "Conclusion introduces a percentage and a derived difference absent from Results",
+      "paragraph": "P11",
+      "sentence": "P11.S2",
+      "locator": "§Conclusion ¶1",
+      "anchor": "30% of participants showed the effect, and it is universally applicable.",
+      "evidence": [
+        {
+          "quote": "30% of participants showed the effect, and it is universally applicable.",
+          "sentence": "P11.S2",
+          "locator": "§Conclusion ¶1"
+        },
+        {
+          "quote": "Participants with a full night of sleep recalled more words than participants with restricted sleep.",
+          "sentence": "P10.S3",
+          "locator": "§Results ¶1"
+        }
+      ],
+      "recommended_action_ids": [
+        "E7"
+      ]
+    }
+  ],
+  "preserved_numbers": 20,
+  "note": "analysis.maps are deterministic candidates; issue_map is the Agent's judged diagnosis with verbatim anchors. Citations/quotes are not expanded beyond the provided materials."
+}

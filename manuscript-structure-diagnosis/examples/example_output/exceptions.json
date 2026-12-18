@@ -1,0 +1,12 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "exceptions": [
+    {
+      "code": "NO_SUPPORTING_MATERIALS",
+      "severity": "info",
+      "message": "Only the manuscript was provided; diagnosis relies on its text alone.",
+      "detail": "",
+      "action": ""
+    }
+  ]
+}

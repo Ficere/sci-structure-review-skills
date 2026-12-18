@@ -1,0 +1,107 @@
+{
+  "case_id": "SYN-STRUCT-001",
+  "checks": [
+    {
+      "id": "V01_diagnosis",
+      "check": "diagnosis.json present with an issues list",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V02_case_id",
+      "check": "case_id matches the input",
+      "status": "pass",
+      "detail": "SYN-STRUCT-001"
+    },
+    {
+      "id": "V03_issue_schema",
+      "check": "issue schema: id/category/severity/text fields",
+      "status": "pass",
+      "detail": "7 issues"
+    },
+    {
+      "id": "V04_anchors",
+      "check": "every issue anchor is a verbatim manuscript quote in the cited location",
+      "status": "pass",
+      "detail": "7 anchors verified"
+    },
+    {
+      "id": "V05_evidence",
+      "check": "every evidence quote exists in the manuscript/materials with a locator",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V06_coverage",
+      "check": "six rubric categories covered with consistent issue ids",
+      "status": "pass",
+      "detail": "research_question_alignment:issues_found, section_structure:issues_found, argument_chain:issues_found, paragraph_relations:issues_found, redundancy:issues_found, conclusion_boundary:issues_found"
+    },
+    {
+      "id": "V06b_issue_count",
+      "check": "diagnosis has at least 3 locator-addressed issues",
+      "status": "pass",
+      "detail": "7"
+    },
+    {
+      "id": "V07_edit_plan",
+      "check": "edit_plan.json present with an edits list",
+      "status": "pass",
+      "detail": "7 edits"
+    },
+    {
+      "id": "V08_edit_schema",
+      "check": "edit schema: ids/actions/required fields",
+      "status": "pass",
+      "detail": "7 edits"
+    },
+    {
+      "id": "V09_edit_anchors",
+      "check": "every edit source anchor / before text exists in the manuscript",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V10_edit_executable",
+      "check": "every edit instruction is an executable, locator-targeted action",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V11_edit_targets",
+      "check": "move/merge/insert edits name a concrete target location",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V12_no_new_facts",
+      "check": "edits do not introduce new numbers/citations or wholesale rewrites",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V13_issue_edit_links",
+      "check": "edits reference existing issues",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V14_links",
+      "check": "issue <-> edit links are complete and symmetric",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V15_ordering",
+      "check": "edit ordering covers all edits and respects dependencies",
+      "status": "pass",
+      "detail": "7 steps"
+    },
+    {
+      "id": "V16_overall",
+      "check": "overall verdict/summary and main problem ids",
+      "status": "pass",
+      "detail": ""
+    }
+  ]
+}

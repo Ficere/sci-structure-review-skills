@@ -1,0 +1,185 @@
+{
+  "policy": "No new facts, numbers, citations or references are introduced. The manuscript text is not rewritten by this Skill; every proposed edit is locator-addressed and includes a verbatim before-anchor from the manuscript.",
+  "manuscript_modified": false,
+  "manuscript_sha256": "8745035c496fbf4e2430191dc6a58c688482533fd12545588a8ab5b411b64fbb",
+  "numbers_in_manuscript": 20,
+  "numbers": [
+    {
+      "value": "48",
+      "context": "n is associated with recall accuracy in 48 healthy adults. Recall accuracy was 0.82",
+      "paragraph": "P1",
+      "locator": "§Abstract ¶1",
+      "section": "Abstract"
+    },
+    {
+      "value": "0.82",
+      "context": " 48 healthy adults. Recall accuracy was 0.82 after a full night of sleep and 0.71 aft",
+      "paragraph": "P1",
+      "locator": "§Abstract ¶1",
+      "section": "Abstract"
+    },
+    {
+      "value": "0.71",
+      "context": "as 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003). Thes",
+      "paragraph": "P1",
+      "locator": "§Abstract ¶1",
+      "section": "Abstract"
+    },
+    {
+      "value": "0.003",
+      "context": "ep and 0.71 after restricted sleep (p = 0.003). These findings suggest that sleep dur",
+      "paragraph": "P1",
+      "locator": "§Abstract ¶1",
+      "section": "Abstract"
+    },
+    {
+      "value": "1",
+      "context": "n and has been shown to improve recall [1].",
+      "paragraph": "P2",
+      "locator": "§Introduction ¶1",
+      "section": "Introduction"
+    },
+    {
+      "value": "48",
+      "context": "is cross-sectional survey, we recruited 48 healthy adults from one university site ",
+      "paragraph": "P5",
+      "locator": "§Methods ¶1",
+      "section": "Methods"
+    },
+    {
+      "value": "0.82",
+      "context": "Recall accuracy was 0.82 after a full night of sleep compared wit",
+      "paragraph": "P6",
+      "locator": "§Discussion ¶1",
+      "section": "Discussion"
+    },
+    {
+      "value": "0.71",
+      "context": "ter a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 4",
+      "paragraph": "P6",
+      "locator": "§Discussion ¶1",
+      "section": "Discussion"
+    },
+    {
+      "value": "0.003",
+      "context": "d with 0.71 after restricted sleep (p = 0.003, n = 48).",
+      "paragraph": "P6",
+      "locator": "§Discussion ¶1",
+      "section": "Discussion"
+    },
+    {
+      "value": "48",
+      "context": " after restricted sleep (p = 0.003, n = 48).",
+      "paragraph": "P6",
+      "locator": "§Discussion ¶1",
+      "section": "Discussion"
+    },
+    {
+      "value": "1",
+      "context": "n and has been shown to improve recall [1]. These results prove that sleep comple",
+      "paragraph": "P7",
+      "locator": "§Discussion ¶2",
+      "section": "Discussion"
+    },
+    {
+      "value": "48",
+      "context": "We collected recall accuracy for 48 participants across 8 weeks. Recall accu",
+      "paragraph": "P10",
+      "locator": "§Results ¶1",
+      "section": "Results"
+    },
+    {
+      "value": "8",
+      "context": "all accuracy for 48 participants across 8 weeks. Recall accuracy was 0.82 after a ",
+      "paragraph": "P10",
+      "locator": "§Results ¶1",
+      "section": "Results"
+    },
+    {
+      "value": "0.82",
+      "context": "nts across 8 weeks. Recall accuracy was 0.82 after a full night of sleep and 0.71 aft",
+      "paragraph": "P10",
+      "locator": "§Results ¶1",
+      "section": "Results"
+    },
+    {
+      "value": "0.71",
+      "context": "as 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003, n = 4",
+      "paragraph": "P10",
+      "locator": "§Results ¶1",
+      "section": "Results"
+    },
+    {
+      "value": "0.003",
+      "context": "ep and 0.71 after restricted sleep (p = 0.003, n = 48). Participants with a full nigh",
+      "paragraph": "P10",
+      "locator": "§Results ¶1",
+      "section": "Results"
+    },
+    {
+      "value": "30%",
+      "context": "emory consolidation in all populations. 30% of participants showed the effect, and ",
+      "paragraph": "P11",
+      "locator": "§Conclusion ¶1",
+      "section": "Conclusion"
+    },
+    {
+      "value": "0.11",
+      "context": " this work, recall accuracy improved by 0.11 (from 0.71 to 0.82).",
+      "paragraph": "P11",
+      "locator": "§Conclusion ¶1",
+      "section": "Conclusion"
+    },
+    {
+      "value": "0.71",
+      "context": " recall accuracy improved by 0.11 (from 0.71 to 0.82).",
+      "paragraph": "P11",
+      "locator": "§Conclusion ¶1",
+      "section": "Conclusion"
+    },
+    {
+      "value": "0.82",
+      "context": "accuracy improved by 0.11 (from 0.71 to 0.82).",
+      "paragraph": "P11",
+      "locator": "§Conclusion ¶1",
+      "section": "Conclusion"
+    }
+  ],
+  "quotes": [
+    {
+      "issue_id": "D1",
+      "quote": "We propose a three-stage consolidation architecture model of sleep-dependent memory.",
+      "locator": "§Introduction ¶3"
+    },
+    {
+      "issue_id": "D2",
+      "quote": "Recall accuracy was 0.82 after a full night of sleep compared with 0.71 after restricted sleep (p = 0.003, n = 48).",
+      "locator": "§Discussion ¶1"
+    },
+    {
+      "issue_id": "D3",
+      "quote": "Sleep architecture causes the observed difference in recall.",
+      "locator": "§Discussion ¶4"
+    },
+    {
+      "issue_id": "D4",
+      "quote": "Sleep is essential for memory consolidation and has been shown to improve recall [1].",
+      "locator": "§Introduction ¶1"
+    },
+    {
+      "issue_id": "D5",
+      "quote": "We collected recall accuracy for 48 participants across 8 weeks.",
+      "locator": "§Results ¶1"
+    },
+    {
+      "issue_id": "D6",
+      "quote": "These results demonstrate that sleep duration drives memory consolidation in all populations.",
+      "locator": "§Conclusion ¶1"
+    },
+    {
+      "issue_id": "D7",
+      "quote": "30% of participants showed the effect, and it is universally applicable.",
+      "locator": "§Conclusion ¶1"
+    }
+  ]
+}
