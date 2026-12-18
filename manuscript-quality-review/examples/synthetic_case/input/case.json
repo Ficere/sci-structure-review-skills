@@ -1,0 +1,12 @@
+{
+  "case_id": "SYNTH-QUALITY-REVIEW-01",
+  "task_instruction": "Perform a six-facet quality review of the supplied full manuscript text (fact verification, citation support, methods/design, statistical reporting, argument chain, academic compliance) and deliver typed, located findings with evidence and suggested fixes.",
+  "output_contract": {
+    "case_id": "keep as supplied",
+    "review_report": "structured review report with findings by facet, severity and status",
+    "findings": "typed findings list with quote, locator, rationale, evidence and suggested fix",
+    "evidence_map": "evidence/locator index for every finding",
+    "coverage": "which of the six facets were checked, scope and what was not checked"
+  },
+  "source": {"title": "Synthetic review example (not an evaluation case)", "doi": null}
+}

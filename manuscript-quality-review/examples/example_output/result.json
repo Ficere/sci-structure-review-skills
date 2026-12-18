@@ -1,0 +1,117 @@
+{
+  "case_id": "SYNTH-QUALITY-REVIEW-01",
+  "status": "completed",
+  "review_report": "review_report.md",
+  "findings": "findings.json",
+  "evidence_map": "evidence_index.json",
+  "coverage": "coverage.json",
+  "deliverables": {
+    "review_report": "review_report.md",
+    "findings": "findings.json",
+    "findings_csv": "findings.csv",
+    "coverage": "coverage.json",
+    "evidence_index": "evidence_index.json"
+  },
+  "absolute_paths": {
+    "review_report": "/app/output/review_report.md",
+    "findings": "/app/output/findings.json",
+    "findings_csv": "/app/output/findings.csv",
+    "coverage": "/app/output/coverage.json",
+    "evidence_index": "/app/output/evidence_index.json"
+  },
+  "manuscript": {
+    "file": "materials/manuscript-fulltext.md",
+    "sha256": "5665bf4c71b350a85181e8979359860fd675a44646ed96f2bbb693f87729f3c6",
+    "counts": {
+      "blocks": 22,
+      "paragraphs": 11,
+      "headings": 11,
+      "words": 381,
+      "sentences": 26
+    }
+  },
+  "counts": {
+    "findings_total": 26,
+    "by_status": {
+      "confirmed": 19,
+      "needs_review": 7,
+      "not_an_issue": 0
+    },
+    "by_severity": {
+      "critical": 0,
+      "major": 11,
+      "minor": 15,
+      "info": 0
+    },
+    "by_facet": {
+      "fact_consistency": 2,
+      "citation_support": 5,
+      "methods_design": 5,
+      "statistics_reporting": 4,
+      "argument_chain": 5,
+      "academic_compliance": 5
+    },
+    "confirmed": 19,
+    "needs_review": 7,
+    "not_an_issue": 0,
+    "candidates_total": 23,
+    "decisions_recorded": 23,
+    "decisions": {
+      "accepted": 16,
+      "rejected": 1,
+      "needs_review": 6,
+      "refined": 0
+    },
+    "facets_checked": 6,
+    "facets_not_checked": 0
+  },
+  "checks": {
+    "all_six_facets_reported": true,
+    "all_quotes_verified": true,
+    "all_candidates_decided": true,
+    "confirmed_have_evidence_and_fix": true,
+    "needs_review_disclosed": 7,
+    "gate": "PASS"
+  },
+  "uncertainty": [
+    {
+      "finding_id": "F04",
+      "title": "Funding statement not found",
+      "why": "No funding/grant statement is present. Many journals require one even when there was no specific funding; whether it is required depends on the target journal, which was not supplied."
+    },
+    {
+      "finding_id": "F05",
+      "title": "Competing-interests declaration not found",
+      "why": "No competing-interests declaration is present; journals typically require an explicit statement, but the target journal's policy is not supplied."
+    },
+    {
+      "finding_id": "F18",
+      "title": "Claim that IL-6 mediates checkpoint-blockade resistance is attributed to [2] without the cited source",
+      "why": "The sentence attributes a specific mechanistic claim to [2]. The cited paper's text is not part of the input, so support cannot be verified; this is an open check rather than a confirmed mismatch."
+    },
+    {
+      "finding_id": "F19",
+      "title": "'Key driver' claim attributed to [1] cannot be confirmed without the cited paper",
+      "why": "The opening claim that IL-6 is 'a key driver of T-cell exhaustion' cites [1]. The cited source text was not supplied, so whether [1] uses causal language or reports an association cannot be determined"
+    },
+    {
+      "finding_id": "F23",
+      "title": "Randomisation not described for the mouse experiment",
+      "why": "Mice received anti-IL-6 antibody or isotype control but no randomisation/allocation method is described. Whether this is required depends on the study design; flagged for confirmation."
+    },
+    {
+      "finding_id": "F24",
+      "title": "Blinding of outcome assessment is not described",
+      "why": "No statement on blinding of outcome assessment or group allocation; may be required for the animal experiment and flow-cytometry readout. Flagged for confirmation."
+    },
+    {
+      "finding_id": "F25",
+      "title": "Sample-size justification is not reported",
+      "why": "No power analysis or sample-size justification is given; for an exploratory single-arm study this may be acceptable but should be stated."
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "contract_source": "/input/case.json",
+  "generated_at": "2026-12-18T23:41:01Z"
+}

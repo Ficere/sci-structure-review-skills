@@ -1,0 +1,13 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "completed | incomplete",
+  "deliverables": {
+    "review_report": "review_report.md", "findings": "findings.json", "findings_csv": "findings.csv",
+    "coverage": "coverage.json", "evidence_index": "evidence_index.json"
+  },
+  "counts": {"findings_total": 0, "confirmed": 0, "needs_review": 0, "not_an_issue": 0, "facets_checked": 6},
+  "checks": {"gate": "PASS", "all_six_facets_reported": true, "all_quotes_verified": true},
+  "uncertainty": [],
+  "warnings": [],
+  "errors": []
+}

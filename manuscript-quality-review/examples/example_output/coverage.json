@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "skill": "manuscript-quality-review/1.0.0",
+  "manuscript_sha256": "5665bf4c71b350a85181e8979359860fd675a44646ed96f2bbb693f87729f3c6",
+  "counts": {
+    "findings_total": 26,
+    "by_status": {
+      "confirmed": 19,
+      "needs_review": 7,
+      "not_an_issue": 0
+    },
+    "by_severity": {
+      "critical": 0,
+      "major": 11,
+      "minor": 15,
+      "info": 0
+    },
+    "by_facet": {
+      "fact_consistency": 2,
+      "citation_support": 5,
+      "methods_design": 5,
+      "statistics_reporting": 4,
+      "argument_chain": 5,
+      "academic_compliance": 5
+    },
+    "confirmed": 19,
+    "needs_review": 7,
+    "not_an_issue": 0,
+    "candidates_total": 23,
+    "decisions_recorded": 23,
+    "decisions": {
+      "accepted": 16,
+      "rejected": 1,
+      "needs_review": 6,
+      "refined": 0
+    },
+    "facets_checked": 6,
+    "facets_not_checked": 0
+  },
+  "facets": {
+    "fact_consistency": {
+      "label": "Fact verification / internal consistency (事实核验)",
+      "checked": true,
+      "scope": "Participant counts and percentages across Abstract/Methods/Results; internal number/unit/term consistency; Abstract values vs Results.",
+      "not_checked_reason": "",
+      "findings_total": 2,
+      "confirmed": 2,
+      "needs_review": 0,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    },
+    "citation_support": {
+      "label": "Citation support (引用支持)",
+      "checked": true,
+      "scope": "Every numeric [n] and author-year citation matched against the reference list; uncited references; claim attribution flagged needs_review where the cited text was not supplied.",
+      "not_checked_reason": "",
+      "findings_total": 5,
+      "confirmed": 3,
+      "needs_review": 2,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    },
+    "methods_design": {
+      "label": "Methods & design (方法设计)",
+      "checked": true,
+      "scope": "Design, control/comparator, eligibility criteria, randomisation, blinding, sample-size justification and replication statements in Methods.",
+      "not_checked_reason": "",
+      "findings_total": 5,
+      "confirmed": 2,
+      "needs_review": 3,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    },
+    "statistics_reporting": {
+      "label": "Statistical reporting (统计报告)",
+      "checked": true,
+      "scope": "Test name, n per group, effect size/CI, dispersion, multiple comparisons and significance wording vs reported p values.",
+      "not_checked_reason": "",
+      "findings_total": 4,
+      "confirmed": 4,
+      "needs_review": 0,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    },
+    "argument_chain": {
+      "label": "Argument chain & logic (论证链)",
+      "checked": true,
+      "scope": "Causal/absolute language vs the single-arm observational design, generalisation, limitations, and aim-to-conclusion alignment.",
+      "not_checked_reason": "",
+      "findings_total": 5,
+      "confirmed": 5,
+      "needs_review": 0,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    },
+    "academic_compliance": {
+      "label": "Academic compliance & publishability (学术规范)",
+      "checked": true,
+      "scope": "Core section completeness, ethics/consent, data availability, funding, competing interests and trial-registration statements.",
+      "not_checked_reason": "",
+      "findings_total": 5,
+      "confirmed": 3,
+      "needs_review": 2,
+      "not_an_issue": 0,
+      "status": "issues_found"
+    }
+  },
+  "all_facets_checked": true,
+  "generated_at": "2026-12-18T23:41:01Z"
+}

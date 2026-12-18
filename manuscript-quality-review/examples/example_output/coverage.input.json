@@ -1,0 +1,38 @@
+{
+  "facets": {
+    "fact_consistency": {
+      "checked": true,
+      "scope": "Participant counts and percentages across Abstract/Methods/Results; internal number/unit/term consistency; Abstract values vs Results.",
+      "notes": "Numbers were compared verbatim; units checked for reported measures."
+    },
+    "citation_support": {
+      "checked": true,
+      "scope": "Every numeric [n] and author-year citation matched against the reference list; uncited references; claim attribution flagged needs_review where the cited text was not supplied.",
+      "notes": "No online database or cited full text was available."
+    },
+    "methods_design": {
+      "checked": true,
+      "scope": "Design, control/comparator, eligibility criteria, randomisation, blinding, sample-size justification and replication statements in Methods.",
+      "notes": "Assessed what the text reports; silence is marked needs_review where a method could have been performed but omitted."
+    },
+    "statistics_reporting": {
+      "checked": true,
+      "scope": "Test name, n per group, effect size/CI, dispersion, multiple comparisons and significance wording vs reported p values.",
+      "notes": "p values not recomputed from raw data (not supplied)."
+    },
+    "argument_chain": {
+      "checked": true,
+      "scope": "Causal/absolute language vs the single-arm observational design, generalisation, limitations, and aim-to-conclusion alignment.",
+      "notes": "Judgement based on the study design described in Methods."
+    },
+    "academic_compliance": {
+      "checked": true,
+      "scope": "Core section completeness, ethics/consent, data availability, funding, competing interests and trial-registration statements.",
+      "notes": "Journal-specific policies were not supplied; funding/competing-interests requirements flagged needs_review."
+    }
+  },
+  "not_checked_items": [
+    "Target-journal-specific formatting and reference style (no author guidelines supplied).",
+    "External verification of cited papers and raw-data reanalysis (sources not supplied)."
+  ]
+}

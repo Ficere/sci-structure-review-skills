@@ -1,0 +1,569 @@
+{
+  "manuscript": {
+    "source": "materials/manuscript-fulltext.md",
+    "sha256": "5665bf4c71b350a85181e8979359860fd675a44646ed96f2bbb693f87729f3c6",
+    "counts": {
+      "blocks": 22,
+      "paragraphs": 11,
+      "headings": 11,
+      "words": 381,
+      "sentences": 26
+    },
+    "sections": {
+      "other": {
+        "line_start": 1,
+        "line_end": 3,
+        "paragraphs": []
+      },
+      "abstract": {
+        "line_start": 3,
+        "line_end": 7,
+        "paragraphs": [
+          "P001"
+        ]
+      },
+      "introduction": {
+        "line_start": 7,
+        "line_end": 11,
+        "paragraphs": [
+          "P002"
+        ]
+      },
+      "methods": {
+        "line_start": 25,
+        "line_end": 29,
+        "paragraphs": [
+          "P006"
+        ]
+      },
+      "results": {
+        "line_start": 29,
+        "line_end": 33,
+        "paragraphs": [
+          "P007"
+        ]
+      },
+      "discussion": {
+        "line_start": 33,
+        "line_end": 37,
+        "paragraphs": [
+          "P008"
+        ]
+      },
+      "references": {
+        "line_start": 37,
+        "line_end": 44,
+        "paragraphs": [
+          "P009",
+          "P010",
+          "P011"
+        ]
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "facet": "academic_compliance",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "",
+      "locator": {
+        "section": "methods",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add an Ethics statement naming the approving committee and approval number(s) for human and animal work",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "checked the whole text for ethic/IRB/approval/consent wording: none found; humans and mice both reported",
+      "source_candidate": "PC01",
+      "needs_human_review": false
+    },
+    {
+      "id": "F02",
+      "facet": "academic_compliance",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "",
+      "locator": {
+        "section": "methods",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add to the Ethics statement",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "no match for consent / informed consent anywhere in the text",
+      "source_candidate": "PC02",
+      "needs_human_review": false
+    },
+    {
+      "id": "F03",
+      "facet": "academic_compliance",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "data_availability",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add a Data availability statement after the Discussion/References",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "checked the whole text for data availability / data sharing wording: none found",
+      "source_candidate": "PC03",
+      "needs_human_review": false
+    },
+    {
+      "id": "F04",
+      "facet": "academic_compliance",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "funding",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add Declarations (funding)",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "no funding wording found",
+      "source_candidate": "PC04",
+      "needs_human_review": true
+    },
+    {
+      "id": "F05",
+      "facet": "academic_compliance",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "conflicts",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add Declarations (competing interests)",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "no conflict-of-interest wording found",
+      "source_candidate": "PC05",
+      "needs_human_review": true
+    },
+    {
+      "id": "F06",
+      "facet": "fact_consistency",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "We enrolled 40 patients with advanced solid tumors between January 2019 and December 2020 (single-arm, open-label design).",
+      "locator": {
+        "paragraph_id": "P003",
+        "section": "methods",
+        "line_start": 15,
+        "line_end": 15,
+        "sentence_id": "P003-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "Methods P003-S1: '40 patients'; Abstract P001-S2: 'enrolled 42 patients'; Results P007-S1: 'In a cohort of 42 patients'",
+      "source_candidate": "PC06",
+      "needs_human_review": false
+    },
+    {
+      "id": "F07",
+      "facet": "statistics_reporting",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "The change in PD-1 expression was not significant (p = 0.02).",
+      "locator": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "sentence_id": "P007-S3",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "p = 0.02 vs significance threshold p < 0.05 in P005-S1; wording 'not significant'",
+      "source_candidate": "PC07",
+      "needs_human_review": false
+    },
+    {
+      "id": "F08",
+      "facet": "statistics_reporting",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "Tumor-infiltrating CD8+ T cells showed reduced PD-1 expression after treatment (mean fluorescence intensity 1,240 vs 1,810; p = 0.04).",
+      "locator": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "sentence_id": "P007-S2",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "checked the whole text for ±/SD/SE/SEM/IQR/CI wording: none found",
+      "source_candidate": "PC09",
+      "needs_human_review": false
+    },
+    {
+      "id": "F09",
+      "facet": "methods_design",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "We enrolled 40 patients with advanced solid tumors between January 2019 and December 2020 (single-arm, open-label design).",
+      "locator": {
+        "paragraph_id": "P003",
+        "section": "methods",
+        "line_start": 15,
+        "line_end": 15,
+        "sentence_id": "P003-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "cohort wording present; no eligibility/inclusion/exclusion wording anywhere in the text",
+      "source_candidate": "PC11",
+      "needs_human_review": false
+    },
+    {
+      "id": "F10",
+      "facet": "argument_chain",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "These results demonstrate that IL-6 blockade reverses T-cell exhaustion in patients with solid tumors.",
+      "locator": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "sentence_id": "P001-S4",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "design cue: 'single-arm, open-label' (P003-S1); causal verbs in quote",
+      "source_candidate": "PC15",
+      "needs_human_review": false
+    },
+    {
+      "id": "F11",
+      "facet": "argument_chain",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "These results demonstrate that IL-6 blockade reverses exhaustion [3].",
+      "locator": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "sentence_id": "P007-S4",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "design cue: single-arm (P003-S1); causal verbs in quote",
+      "source_candidate": "PC16",
+      "needs_human_review": false
+    },
+    {
+      "id": "F12",
+      "facet": "argument_chain",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "Our findings demonstrate that IL-6 blockade reverses T-cell exhaustion and suggest this therapy could cure solid tumors.",
+      "locator": {
+        "paragraph_id": "P008",
+        "section": "discussion",
+        "line_start": 35,
+        "line_end": 35,
+        "sentence_id": "P008-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "design cue: single-arm, open-label; n = 42; no comparator",
+      "source_candidate": "PC17",
+      "needs_human_review": false
+    },
+    {
+      "id": "F13",
+      "facet": "argument_chain",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "discussion",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add a Limitations paragraph to the Discussion",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "checked the whole text for limitation wording: none found",
+      "source_candidate": "PC18",
+      "needs_human_review": false
+    },
+    {
+      "id": "F14",
+      "facet": "argument_chain",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "IL-6 blockade may therefore be a universal strategy for all patients with solid tumors.",
+      "locator": {
+        "paragraph_id": "P008",
+        "section": "discussion",
+        "line_start": 35,
+        "line_end": 35,
+        "sentence_id": "P008-S2",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "study population: 42 patients with advanced solid tumors (P001/P003); single-arm design",
+      "source_candidate": "PC19",
+      "needs_human_review": false
+    },
+    {
+      "id": "F15",
+      "facet": "citation_support",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "These results demonstrate that IL-6 blockade reverses exhaustion [3].",
+      "locator": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "sentence_id": "P007-S4",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "in-text citations: [1], [2], [3]; reference list entries: [1], [2], [4]",
+      "source_candidate": "PC20",
+      "needs_human_review": false
+    },
+    {
+      "id": "F16",
+      "facet": "citation_support",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "[4] Synthetic reference on T-cell metabolism. Journal of Synthetic Immunology (2021).",
+      "locator": {
+        "paragraph_id": "P011",
+        "section": "references",
+        "line_start": 43,
+        "line_end": 43,
+        "sentence_id": "P011-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "in-text citations: [1], [2], [3]; reference list: [1], [2], [4]",
+      "source_candidate": "PC21",
+      "needs_human_review": false
+    },
+    {
+      "id": "F17",
+      "facet": "citation_support",
+      "status": "confirmed",
+      "severity": "major",
+      "quote": "The role of IL-6 in checkpoint blockade resistance has also been described (Smith et al., 2020).",
+      "locator": {
+        "paragraph_id": "P002",
+        "section": "introduction",
+        "line_start": 9,
+        "line_end": 9,
+        "sentence_id": "P002-S3",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "searched reference list for 'Smith' and '2020': no match; entries [1], [2], [4]",
+      "source_candidate": "PC22",
+      "needs_human_review": false
+    },
+    {
+      "id": "F18",
+      "facet": "citation_support",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "Previous studies have shown that IL-6 signaling mediates resistance to checkpoint blockade [2].",
+      "locator": {
+        "paragraph_id": "P002",
+        "section": "introduction",
+        "line_start": 9,
+        "line_end": 9,
+        "sentence_id": "P002-S2",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "cited source [2] not supplied; reference list only gives a title",
+      "source_candidate": "PC23",
+      "needs_human_review": true
+    },
+    {
+      "id": "F19",
+      "facet": "citation_support",
+      "status": "needs_review",
+      "severity": "major",
+      "quote": "IL-6 is a key driver of T-cell exhaustion in chronic inflammation and cancer [1].",
+      "locator": {
+        "paragraph_id": "P002",
+        "section": "introduction",
+        "line_start": 9,
+        "line_end": 9,
+        "sentence_id": "P002-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "cited source [1] not supplied; reference list gives only a title",
+      "source_candidate": null,
+      "needs_human_review": true
+    },
+    {
+      "id": "F20",
+      "facet": "methods_design",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "All patients received anti-IL-6 antibody every two weeks for 12 weeks.",
+      "locator": {
+        "paragraph_id": "P003",
+        "section": "methods",
+        "line_start": 15,
+        "line_end": 15,
+        "sentence_id": "P003-S2",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "design: single-arm, open-label (P003-S1); no control/placebo/untreated comparator described for patients (isotype control only in mice, P006-S1)",
+      "source_candidate": null,
+      "needs_human_review": false
+    },
+    {
+      "id": "F21",
+      "facet": "statistics_reporting",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "Data were compared using two-sided t tests; p < 0.05 was considered significant.",
+      "locator": {
+        "paragraph_id": "P005",
+        "section": "methods",
+        "line_start": 23,
+        "line_end": 23,
+        "sentence_id": "P005-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "P005-S1 names only 'two-sided t tests; p < 0.05'; no n, pairing or repeated-measures statement",
+      "source_candidate": null,
+      "needs_human_review": false
+    },
+    {
+      "id": "F22",
+      "facet": "fact_consistency",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "Tumor-infiltrating CD8+ T cells showed reduced PD-1 expression after treatment (mean fluorescence intensity 1,240 vs 1,810; p = 0.04).",
+      "locator": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "sentence_id": "P007-S2",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "quote reports MFI values 1,240 vs 1,810 with no unit",
+      "source_candidate": null,
+      "needs_human_review": false
+    },
+    {
+      "id": "F23",
+      "facet": "methods_design",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "Mice were housed under specific-pathogen-free conditions and received anti-IL-6 antibody or isotype control.",
+      "locator": {
+        "paragraph_id": "P006",
+        "section": "methods",
+        "line_start": 27,
+        "line_end": 27,
+        "sentence_id": "P006-S1",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "animal + intervention wording present; no random wording",
+      "source_candidate": "PC12",
+      "needs_human_review": true
+    },
+    {
+      "id": "F24",
+      "facet": "methods_design",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "methods",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add a blinding statement to Methods",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "no blind/blinded wording found",
+      "source_candidate": "PC13",
+      "needs_human_review": true
+    },
+    {
+      "id": "F25",
+      "facet": "methods_design",
+      "status": "needs_review",
+      "severity": "minor",
+      "quote": "",
+      "locator": {
+        "section": "methods",
+        "paragraph_id": null,
+        "line_start": null,
+        "line_end": null,
+        "note": "absent; add a sample-size justification to Methods",
+        "quote_verified": null
+      },
+      "quote_verified": null,
+      "evidence": "sample size reported; no power/sample-size justification wording",
+      "source_candidate": "PC14",
+      "needs_human_review": true
+    },
+    {
+      "id": "F26",
+      "facet": "statistics_reporting",
+      "status": "confirmed",
+      "severity": "minor",
+      "quote": "Anti-IL-6 treatment increased IFN-γ+ CD8+ T cells from 12.5% to 24.0% (p = 0.03).",
+      "locator": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "sentence_id": "P001-S3",
+        "quote_verified": true
+      },
+      "quote_verified": true,
+      "evidence": "checked the whole text for 95% CI / effect size / OR / HR / RR / mean difference wording: none found",
+      "source_candidate": "PC08",
+      "needs_human_review": false
+    }
+  ],
+  "undecided_candidates": [],
+  "suppressed": [
+    {
+      "candidate_id": "PC10",
+      "facet": "statistics_reporting",
+      "reason": "Exploratory single-arm pilot with five pre-specified comparisons; journals differ on whether multiple-comparison correction is required. Not recorded as a confirmed defect; the reporting wording is covered by F07/F08/F21/F26."
+    }
+  ],
+  "rule": "every finding quote must be a verbatim (whitespace-normalised) substring of the manuscript and reside in the stated paragraph/line range; absence findings have no quote and must state where content is missing"
+}

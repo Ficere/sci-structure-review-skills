@@ -1,0 +1,48 @@
+{
+  "_comment": "Copy to /app/work/findings.json. Delete _comment. Every confirmed finding needs quote/locator/rationale/evidence/suggested_fix; absence findings use absent:true with quote:\"\" and locator.note.",
+  "review_scope": "six-facet quality review of the supplied full manuscript text",
+  "candidate_decisions": {
+    "PC01": "accepted",
+    "PC02": "needs_review",
+    "PC03": "rejected"
+  },
+  "suppressed": [
+    {"candidate_id": "PC03", "facet": "statistics_reporting", "reason": "why this prescreen candidate is a false positive for this manuscript"}
+  ],
+  "findings": [
+    {
+      "id": "F01", "facet": "academic_compliance", "check_item": "ethics_statement",
+      "type": "missing_ethics_statement", "severity": "major", "status": "confirmed",
+      "title": "One-line statement of the problem",
+      "quote": "", "absent": true,
+      "locator": {"section": "methods", "paragraph_id": null, "line_start": null, "line_end": null,
+                  "note": "absent; add an Ethics statement after Methods"},
+      "rationale": "Why this is a problem (>=20 chars), based on the text",
+      "evidence": "What was checked / which sentence/rule supports this",
+      "suggested_fix": "Concrete action for the authors",
+      "confidence": "high", "needs_human_review": false, "source_candidate": "PC01"
+    },
+    {
+      "id": "F02", "facet": "statistics_reporting", "check_item": "significance_reporting",
+      "type": "significance_mismatch", "severity": "major", "status": "confirmed",
+      "title": "Wording contradicts the reported p value",
+      "quote": "exact verbatim sentence from the manuscript", "absent": false,
+      "locator": {"paragraph_id": "P007", "section": "results", "line_start": 31, "line_end": 31,
+                  "sentence_id": "P007-S3"},
+      "rationale": "…", "evidence": "…", "suggested_fix": "…",
+      "confidence": "high", "needs_human_review": false, "source_candidate": "PC07"
+    },
+    {
+      "id": "F03", "facet": "citation_support", "check_item": "citation_claim_support",
+      "type": "citation_claim_mismatch", "severity": "major", "status": "needs_review",
+      "title": "Claim attributed to [2] needs checking against the cited paper",
+      "quote": "exact verbatim sentence from the manuscript", "absent": false,
+      "locator": {"paragraph_id": "P002", "section": "introduction", "line_start": 9, "line_end": 9,
+                  "sentence_id": "P002-S2"},
+      "rationale": "The cited paper's text is not in the input, so the claim cannot be confirmed either way; how to resolve: …",
+      "evidence": "cited source [2] not supplied",
+      "suggested_fix": "Read [2]; cite the specific finding or soften the wording",
+      "confidence": "low", "needs_human_review": true
+    }
+  ]
+}

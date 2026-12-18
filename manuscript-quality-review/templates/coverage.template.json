@@ -1,0 +1,11 @@
+{
+  "facets": {
+    "fact_consistency": {"checked": true, "scope": "numbers/units/terms across Abstract/Methods/Results; Abstract values vs Results", "notes": ""},
+    "citation_support": {"checked": true, "scope": "in-text citations vs reference list; uncited references; claim attribution flagged needs_review where cited texts unavailable", "notes": ""},
+    "methods_design": {"checked": true, "scope": "design, control, eligibility, randomisation, blinding, power, replication", "notes": ""},
+    "statistics_reporting": {"checked": true, "scope": "test name, n, effect size/CI, dispersion, multiple comparisons, significance wording vs p", "notes": ""},
+    "argument_chain": {"checked": true, "scope": "causal/generalisation language vs design, limitations, aim-to-conclusion", "notes": ""},
+    "academic_compliance": {"checked": true, "scope": "core sections, ethics/consent, data availability, funding, competing interests, registration", "notes": ""}
+  },
+  "not_checked_items": ["why something was not checked"]
+}
